@@ -1,0 +1,388 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#11100f"><title>Yawari Blendz | The Art of the Blend</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#11100f;--panel:#1b1917;--gold:#c9a66b;--gold2:#e8d0a3;--cream:#f5f0e8;--muted:#aaa095;--line:#ffffff20}*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:85px}body{margin:0;background:var(--bg);color:var(--cream);font-family:"DM Sans",sans-serif;line-height:1.6}a{color:inherit;text-decoration:none}button,input,select,textarea{font:inherit}.wrap{width:min(1160px,calc(100% - 40px));margin:auto}.serif{font-family:"Playfair Display",serif}.eyebrow{font-size:.7rem;letter-spacing:.23em;text-transform:uppercase;color:var(--gold);font-weight:700}.gold{color:var(--gold2)}.btn{display:inline-flex;justify-content:center;align-items:center;gap:10px;padding:13px 21px;border:1px solid var(--gold);background:var(--gold);color:#171411;font-weight:700;cursor:pointer;transition:.25s;border-radius:2px}.btn:hover{background:var(--gold2);transform:translateY(-2px);box-shadow:0 12px 30px #c9a66b25}.outline{background:transparent;color:var(--gold2)}.outline:hover{background:var(--gold);color:#171411}.small{padding:9px 14px;font-size:.8rem}.nav{position:fixed;z-index:20;top:0;left:0;right:0;background:#11100fe8;backdrop-filter:blur(16px);border-bottom:1px solid transparent;transition:.3s}.nav.scrolled{border-color:var(--line)}.navin{height:76px;display:flex;align-items:center;justify-content:space-between}.brand{display:flex;gap:12px;align-items:center}.mark{width:37px;height:37px;border:1px solid var(--gold);display:grid;place-items:center;color:var(--gold);font:600 1.3rem "Playfair Display";transform:rotate(45deg)}.mark span{transform:rotate(-45deg)}.brandname{font:600 1.05rem "Playfair Display";letter-spacing:.09em}.brandname small{display:block;font:600 .55rem "DM Sans";letter-spacing:.24em;color:var(--gold)}.links{display:flex;align-items:center;gap:25px;font-size:.84rem;color:#d7cfc4}.links a:hover{color:var(--gold2)}.hamb{display:none;background:none;border:0;color:white;font-size:1.5rem}.hero{min-height:750px;height:94svh;display:flex;align-items:center;position:relative;overflow:hidden;padding-top:76px;background:linear-gradient(90deg,#11100f 0%,#11100fee 38%,#11100f65 75%,#11100f88),url("https://images.unsplash.com/photo-1622286342621-4bd786c2447c?auto=format&fit=crop&w=1800&q=85") center/cover}.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,var(--bg),transparent 30%),radial-gradient(ellipse at 75% 45%,#c9a66b20,transparent 45%)}.hero-content{position:relative;z-index:1;max-width:700px;padding:70px 0}.hero h1{font:600 clamp(3.7rem,8vw,7.2rem)/.98 "Playfair Display";letter-spacing:-.04em;margin:20px 0}.hero h1 em{color:var(--gold2);font-weight:500}.hero p{color:#c6bdb2;max-width:520px;font-size:1.02rem;margin:25px 0 32px}.actions{display:flex;gap:13px;flex-wrap:wrap}.note{margin-top:58px;color:#bdb3a7;font-size:.73rem;letter-spacing:.13em}.note:before{content:"";display:inline-block;width:40px;height:1px;background:var(--gold);vertical-align:middle;margin-right:13px}.cue{position:absolute;z-index:2;right:4%;bottom:65px;writing-mode:vertical-rl;font-size:.65rem;letter-spacing:.2em;color:var(--gold)}
+.strip{background:#171614;border-block:1px solid var(--line)}.stripgrid{display:grid;grid-template-columns:repeat(3,1fr)}.stripitem{padding:27px;border-right:1px solid var(--line);display:flex;gap:15px;align-items:center}.stripitem:last-child{border:0}.ico{font-size:1.5rem;color:var(--gold)}.stripitem b{display:block;font:500 1.05rem "Playfair Display"}.stripitem small{color:var(--muted)}
+section.pad{padding:100px 0}.head{max-width:650px;margin-bottom:42px}.head h2,.about h2,.booking h2{font:600 clamp(2.4rem,5vw,4rem)/1.07 "Playfair Display";margin:12px 0 18px}.head p,.about p{color:var(--muted)}.aboutgrid{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}.aboutphoto{min-height:520px;background:linear-gradient(0deg,#1119,transparent),url("https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=1000&q=85") center/cover;position:relative;border:1px solid #c9a66b55}.aboutphoto:after{content:"THE YAWARI EXPERIENCE";position:absolute;bottom:25px;right:-15px;background:var(--gold);color:#171411;padding:12px 16px;font-size:.65rem;letter-spacing:.15em;font-weight:700}.signature{font:italic 1.35rem "Playfair Display";color:var(--gold2);margin-top:25px}
+.dark{background:#171614}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.service{background:var(--panel);border:1px solid var(--line);padding:27px;transition:.3s}.service:hover{transform:translateY(-6px);border-color:#c9a66b88}.num{font:2.1rem "Playfair Display";color:#c9a66b66}.service h3{font:600 1.45rem "Playfair Display";margin:12px 0 7px}.service p{color:var(--muted);font-size:.87rem;min-height:48px}.servicefoot{border-top:1px solid var(--line);padding-top:16px;margin-top:20px;display:flex;justify-content:space-between}.price{color:var(--gold2);font:600 1.1rem "Playfair Display"}.duration{color:var(--muted);font-size:.75rem}
+.gallery{display:grid;grid-template-columns:1.2fr .8fr .8fr;grid-template-rows:220px 220px;gap:13px}.gallery div{overflow:hidden;background:#28231d}.gallery div:first-child{grid-row:span 2}.gallery img{width:100%;height:100%;object-fit:cover;filter:saturate(.8);transition:.65s}.gallery div:hover img{transform:scale(1.07)}
+.team{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.person{background:var(--panel);border:1px solid var(--line);text-align:center;padding:25px}.avatar{width:85px;height:85px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;margin:0 auto 15px;color:var(--gold2);font:2rem "Playfair Display"}.person h3{font:600 1.25rem "Playfair Display";margin:0}.person p{color:var(--muted);font-size:.82rem;margin:5px}
+.booking{background:linear-gradient(120deg,#211d17,#141210 75%);border-block:1px solid #c9a66b33}.bookgrid{display:grid;grid-template-columns:.8fr 1.2fr;gap:55px}.bookinfo p{color:var(--muted)}.points{display:grid;gap:12px;margin-top:28px;font-size:.88rem;color:#d6cec2}.points span:before{content:"✦";color:var(--gold);margin-right:12px}.form{background:#171614;border:1px solid #c9a66b55;padding:28px;box-shadow:0 20px 60px #0004}.form h3{font:600 1.5rem "Playfair Display";margin:0 0 22px}.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:15px}.field{display:flex;flex-direction:column;gap:7px}.field.full{grid-column:1/-1}.field label{font-size:.73rem;letter-spacing:.06em;color:#c9c0b5}.field input,.field select,.field textarea{width:100%;background:#211f1d;color:var(--cream);border:1px solid #ffffff22;padding:12px;outline:none;border-radius:2px}.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--gold)}.field select option{background:#211f1d}.hint{color:var(--muted);font-size:.72rem;margin:12px 0 0}.msg{display:none;padding:12px;margin-top:12px;background:#7dbb9118;border:1px solid #7dbb9144;color:#a7d8b7;font-size:.83rem}.msg.show{display:block}
+.reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.review{background:var(--panel);border:1px solid var(--line);padding:25px}.stars{color:var(--gold);letter-spacing:.14em}.review p{font:italic 1.05rem/1.6 "Playfair Display";color:#c9c0b5;min-height:85px}.review b{font-size:.8rem}
+.contactgrid{display:grid;grid-template-columns:1fr 1fr;gap:55px}.details{display:grid;gap:17px;margin-top:25px}.detail{display:flex;gap:14px;align-items:center}.detailicon{width:40px;height:40px;border:1px solid #c9a66b66;display:grid;place-items:center;color:var(--gold)}.detail b{display:block;font-size:.88rem}.detail small{color:var(--muted)}.map{min-height:300px;display:grid;place-items:center;text-align:center;padding:25px;background:linear-gradient(135deg,#29251f,#171614);border:1px solid var(--line);color:var(--muted)}.map strong{display:block;color:var(--gold2);font:1.5rem "Playfair Display"}
+footer{background:#0c0b0a;padding:42px 0 22px;border-top:1px solid var(--line)}.footop,.footbottom{display:flex;justify-content:space-between;gap:20px;align-items:center}.footop p,.footbottom{font-size:.76rem;color:var(--muted)}.footbottom{border-top:1px solid var(--line);margin-top:25px;padding-top:17px}
+.reveal{opacity:0;transform:translateY(22px);transition:.7s}.reveal.visible{opacity:1;transform:none}
+.adminbtn{position:fixed;z-index:15;bottom:17px;right:17px;background:#201d18;border:1px solid #c9a66b77;color:var(--gold2);padding:9px 13px;font-size:.72rem;cursor:pointer;opacity:.8}.admin{display:none;position:fixed;z-index:40;inset:0;background:var(--bg);overflow:auto}.admin.open{display:block}.adminbar{position:sticky;top:0;background:#171614;border-bottom:1px solid var(--line);padding:15px 0}.adminbarin{display:flex;justify-content:space-between;align-items:center}.admincontent{padding:35px 0 65px}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:13px;margin:25px 0}.stat{background:var(--panel);border:1px solid var(--line);padding:18px}.stat small{color:var(--muted)}.stat strong{display:block;font:2rem "Playfair Display";color:var(--gold2)}.tablewrap{overflow:auto;border:1px solid var(--line)}table{border-collapse:collapse;width:100%;min-width:740px;background:var(--panel)}th,td{text-align:left;padding:13px;border-bottom:1px solid var(--line);font-size:.8rem}th{color:var(--gold2);background:#211f1d}td{color:#ddd4c9}.status{font-size:.7rem;padding:4px 8px;border-radius:20px;background:#c9a66b22;color:var(--gold2)}.status.Confirmed{background:#7dbb9122;color:#a7d8b7}.status.Rejected{background:#df858022;color:#e9a09b}.status.Completed{background:#8ba8d522;color:#a8c2e9}.act{background:none;color:var(--cream);border:1px solid var(--line);padding:6px 8px;margin:2px;font-size:.7rem;cursor:pointer}.act:hover{border-color:var(--gold);color:var(--gold2)}.empty{text-align:center;color:var(--muted);padding:35px}.modal{display:none;position:fixed;z-index:35;inset:0;background:#000b;align-items:center;justify-content:center;padding:20px}.modal.open{display:flex}.modalbox{background:#1b1917;border:1px solid var(--gold);padding:28px;width:min(430px,100%)}
+
+/* Light theme */
+body.light{--bg:#f5f1e9;--panel:#fffdf8;--gold:#9b7136;--gold2:#805a25;--cream:#25211c;--muted:#756d63;--line:#21170d20;color:var(--cream);background:var(--bg)}
+body.light .nav{background:#f8f4eced}
+body.light .links{color:#403a32}
+body.light .strip,body.light .dark{background:#ebe5da}
+body.light .service,body.light .person,body.light .review{background:#fffdf8;border-color:#21170d20}
+body.light .booking{background:linear-gradient(120deg,#eee4d2,#f8f4ec 75%)}
+body.light .form,body.light .adminbar{background:#fffdf8;border-color:#9b713655}
+body.light .field input,body.light .field select,body.light .field textarea{background:#f4efe6;color:#25211c;border-color:#21170d30}
+body.light .field select option{background:#f4efe6;color:#25211c}
+body.light .map{background:linear-gradient(135deg,#e8dfd1,#f5f1e9);border-color:#21170d20}
+body.light footer{background:#e9e2d7}
+body.light .footbottom{border-color:#21170d20}
+body.light .admin{background:#f5f1e9}
+body.light .stat,body.light table{background:#fffdf8;border-color:#21170d20}
+body.light th{background:#eee7dc;color:#805a25}
+body.light td{color:#403a32}
+body.light .act{color:#25211c;border-color:#21170d30}
+body.light .adminbtn{background:#fffdf8;color:#805a25;border-color:#9b7136}
+body.light .mark{border-color:#9b7136;color:#805a25}
+body.light .brandname small{color:#805a25}
+body.light .avatar{color:#805a25;border-color:#9b7136}
+body.light .modalbox{background:#fffdf8;color:#25211c}
+body.light .modal{background:#0007}
+.theme-toggle{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--gold);background:transparent;color:var(--gold2);padding:9px 13px;cursor:pointer;font-size:.78rem;font-weight:700;transition:.2s}
+.theme-toggle:hover{background:var(--gold);color:#171411}
+body.light .theme-toggle{color:#805a25}
+.admin-link{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--gold);background:var(--gold);color:#171411;padding:10px 15px;font-size:.78rem;font-weight:800;letter-spacing:.04em;transition:.2s}
+.admin-link:hover{background:var(--gold2);transform:translateY(-2px)}
+.adminbtn{font-size:.84rem;padding:13px 18px;border-radius:3px;opacity:1;box-shadow:0 8px 25px #0005}
+
+
+/* Light-mode refinements */
+body.light .hero:after{
+  background:linear-gradient(0deg,#11100f 0%,#11100f55 27%,transparent 66%),
+             radial-gradient(ellipse at 75% 45%,#c9a66b20,transparent 45%);
+}
+body.light .hero h1{color:#f5f0e8}
+body.light .hero p{color:#e0d8ce}
+body.light .hero .note{color:#d4c9ba}
+body.light .hero .eyebrow{color:#e8c58e}
+.links .btn:hover,.actions .btn:hover,.btn:hover{
+  color:#171411 !important;
+  -webkit-text-fill-color:#171411;
+}
+.theme-toggle:hover{color:#171411 !important}
+.admin-link{color:#171411 !important}
+.admin-link:hover{color:#171411 !important}
+
+@media(max-width:850px){.bookgrid,.aboutgrid,.contactgrid{gap:30px}.links{gap:15px}.stats{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:680px){.wrap{width:calc(100% - 32px)}.navin{height:68px}.hamb{display:block}.links{display:none;position:absolute;top:68px;left:0;right:0;background:#171614;padding:20px;flex-direction:column;align-items:stretch;border-bottom:1px solid var(--line)}.links.open{display:flex}.links .btn,.links .admin-link,.links .theme-toggle{width:100%;justify-content:center}.hero{height:90svh;min-height:690px;background-position:60% center}.hero h1{font-size:clamp(3.5rem,15vw,5.2rem)}.hero p{font-size:.94rem}.cue{display:none}.stripgrid{grid-template-columns:1fr}.stripitem{border-right:0;border-bottom:1px solid var(--line);padding:18px 5px}.stripitem:last-child{border:0}section.pad{padding:75px 0}.aboutgrid,.bookgrid,.contactgrid{grid-template-columns:1fr}.aboutphoto{min-height:370px;order:2}.aboutcopy{order:1}.cards{grid-template-columns:1fr 1fr}.service{padding:19px}.service p{min-height:70px}.gallery{grid-template-columns:1fr 1fr;grid-template-rows:200px 155px 155px}.gallery div:first-child{grid-row:span 2}.team,.reviews{grid-template-columns:1fr}.form{padding:21px}.formgrid{grid-template-columns:1fr}.field.full{grid-column:auto}.footop,.footbottom{align-items:flex-start;flex-direction:column}.stats{grid-template-columns:1fr 1fr}}
+@media(max-width:390px){.cards{grid-template-columns:1fr}.actions .btn{width:100%}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}.reveal{opacity:1;transform:none}}
+
+/* ===================== V2 UPGRADE ===================== */
+#prog{position:fixed;top:0;left:0;height:3px;width:100%;z-index:60;transform-origin:0 50%;transform:scaleX(0);background:linear-gradient(90deg,#b9780f,#ffe27a,#f7c531);box-shadow:0 0 12px #f7c53188;pointer-events:none}
+.nav{transition:transform .45s cubic-bezier(.2,.7,.2,1),background .3s,border-color .3s}
+.nav.hide{transform:translateY(-100%)}
+html.tchange *,html.tchange *:before,html.tchange *:after{transition:background-color .55s,color .55s,border-color .55s,box-shadow .55s!important}
+
+/* Glossy pill buttons */
+.btn{position:relative;isolation:isolate;overflow:hidden;border-radius:999px;border:1px solid #b87410;padding:13px 26px;color:#2b1a02;font-weight:800;letter-spacing:.015em;background:linear-gradient(180deg,#ffe58a 0%,#f8c630 48%,#e9a21a 100%);box-shadow:inset 0 2px 1px #fff9c8,inset 0 -4px 8px #b8710a77,0 0 0 3px #e9a21a30,0 10px 24px -6px #c9861a88;transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s,filter .35s,background .35s,color .25s}
+.btn:before{content:"";position:absolute;z-index:-1;left:7%;right:7%;top:5%;height:46%;border-radius:999px;background:linear-gradient(180deg,#ffffffa6,#ffffff1a);pointer-events:none}
+.btn:after{content:"";position:absolute;z-index:-1;top:-20%;bottom:-20%;left:-70%;width:38%;background:linear-gradient(100deg,transparent,#ffffffb8,transparent);transform:skewX(-22deg);transition:left .8s ease;pointer-events:none}
+.btn:hover{background:linear-gradient(180deg,#fff0a8 0%,#ffd243 48%,#f0ac22 100%);transform:translateY(-3px) scale(1.035);box-shadow:inset 0 2px 1px #fffbd8,inset 0 -4px 8px #b8710a66,0 0 0 4px #f0ac2238,0 16px 30px -8px #c9861acc}
+.btn:hover:after{left:140%}
+.btn:active{transform:translateY(1px) scale(.97);filter:brightness(.95)}
+.btn:focus-visible,.act:focus-visible,.tswitch:focus-visible{outline:2px solid var(--gold2);outline-offset:3px}
+.btn.small{padding:9px 18px;font-size:.8rem}
+.btn.outline{background:transparent;color:var(--gold2);border:1.5px solid var(--gold);box-shadow:none}
+.btn.outline:before{display:none}
+.btn.outline:hover{background:linear-gradient(180deg,#ffe58a 0%,#f8c630 48%,#e9a21a 100%);color:#2b1a02;box-shadow:inset 0 2px 1px #fff9c8,inset 0 -4px 8px #b8710a77,0 12px 26px -8px #c9861acc}
+.field.full .btn{width:100%}
+.btn .arr{display:inline-block;transition:transform .3s}
+.btn:hover .arr{transform:translate(3px,-3px)}
+
+/* Theme switch (pill, sun/moon) */
+.tswitch{position:relative;flex:none;width:70px;height:36px;border-radius:999px;border:2px solid var(--cream);background:#0a0908;color:#fff;cursor:pointer;padding:0;transition:background .45s,border-color .45s,box-shadow .3s}
+.tswitch:hover{box-shadow:0 0 0 4px #c9a66b30}
+.tswitch .knob{position:absolute;top:3px;left:3px;box-sizing:border-box;width:26px;height:26px;border-radius:50%;background:#f5f0e8;border:2px solid #f5f0e8;transform:translateX(34px);transition:transform .5s cubic-bezier(.3,1.5,.5,1),background .4s,border-color .4s}
+.tswitch:active .knob{width:32px}
+.tswitch .ic{position:absolute;top:50%;width:16px;height:16px;margin-top:-8px;transition:opacity .35s,transform .55s cubic-bezier(.3,1.4,.5,1)}
+.tswitch .ic svg{display:block;width:100%;height:100%}
+.tswitch .ic-moon{left:10px;opacity:1}
+.tswitch .ic-sun{right:10px;opacity:0;transform:rotate(-120deg) scale(.3)}
+body.light .tswitch{background:transparent;border-color:#25211c;color:#25211c}
+body.light .tswitch .knob{transform:translateX(0);background:#fffdf8;border-color:#25211c}
+body.light .tswitch .ic-moon{opacity:0;transform:rotate(120deg) scale(.3)}
+body.light .tswitch .ic-sun{opacity:1;transform:none}
+
+/* Scroll reveal: variants + stagger */
+.reveal{opacity:0;transform:translateY(34px);transition:opacity .85s cubic-bezier(.2,.7,.2,1) var(--dl,0s),transform .85s cubic-bezier(.2,.7,.2,1) var(--dl,0s)}
+.reveal[data-r=left]{transform:translateX(-46px)}
+.reveal[data-r=right]{transform:translateX(46px)}
+.reveal[data-r=zoom]{transform:scale(.92)}
+.reveal.visible{opacity:1;transform:none}
+.reveal.visible.done{--dl:0s;transition:opacity .3s,transform .35s,border-color .3s,box-shadow .3s}
+.service.reveal.visible.done:hover{transform:translateY(-6px)}
+.cue{animation:cue 2.6s ease-in-out infinite}
+@keyframes cue{0%,100%{transform:translateY(0)}50%{transform:translateY(10px)}}
+.hero-content{will-change:transform,opacity}
+
+/* Owner login + dashboard */
+.msg.err{background:#df858018;border-color:#df858055;color:#e9a09b}
+.mrow{display:flex;gap:10px;margin-top:18px;flex-wrap:wrap}
+.modalbox .field{margin-top:14px}
+.modalbox{animation:pop .4s cubic-bezier(.2,.9,.3,1.2)}
+.modalbox.shake{animation:shake .45s}
+@keyframes pop{from{opacity:0;transform:translateY(16px) scale(.94)}to{opacity:1;transform:none}}
+@keyframes shake{20%,60%{transform:translateX(-9px)}40%,80%{transform:translateX(9px)}}
+.adminacts{display:flex;gap:8px;flex-wrap:wrap}
+.admin.open{animation:adm .5s cubic-bezier(.2,.8,.2,1)}
+@keyframes adm{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
+.stat{animation:rowIn .6s cubic-bezier(.2,.8,.2,1) both}
+.stat:nth-child(2){animation-delay:.07s}.stat:nth-child(3){animation-delay:.14s}.stat:nth-child(4){animation-delay:.21s}
+#rows tr{animation:rowIn .5s cubic-bezier(.2,.8,.2,1) both}
+@keyframes rowIn{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.act{border-radius:999px;padding:6px 14px;transition:background .25s,color .25s,border-color .25s,transform .25s}
+.act:hover{background:var(--gold);color:#2b1a02;transform:translateY(-2px)}
+#secretTap{user-select:none;-webkit-user-select:none;cursor:default}
+@media(max-width:680px){.links .tswitch{align-self:center;margin:4px 0}body.light .links{background:#f8f4ec}.adminbarin{flex-wrap:wrap;gap:10px}}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1!important;transform:none!important}.cue,.stat,#rows tr,.admin.open,.modalbox{animation:none!important}}
+
+/* ===== V3: button states (default / hover / pressed / focus / disabled) + eye ===== */
+:root{--b1:#ffe58a;--b2:#f8c630;--b3:#e9a21a}
+.btn{background:linear-gradient(180deg,var(--b1) 0%,var(--b2) 48%,var(--b3) 100%)}
+.btn:hover{background:linear-gradient(180deg,#fff3b0 0%,#ffd84d 48%,#f2b02a 100%)}
+.btn:active{background:linear-gradient(180deg,#ffd34a 0%,#f2b21f 55%,#dc9412 100%);transform:translateY(2px) scale(.96);box-shadow:inset 0 3px 8px #8a560a88,0 2px 8px -2px #c9861a88;filter:none}
+.btn:active:before{opacity:.45}
+.btn:focus-visible{outline:none;box-shadow:0 0 0 3px var(--bg),0 0 0 5px var(--b2),inset 0 2px 1px #fff9c8,inset 0 -4px 8px #b8710a77}
+.btn.outline:focus-visible{box-shadow:0 0 0 3px var(--bg),0 0 0 5px var(--b2)}
+.btn:disabled{background:linear-gradient(180deg,#b3a59c,#928279);border-color:#7d6e66;color:#efe6df;box-shadow:none;cursor:not-allowed;transform:none;filter:none;opacity:.85}
+.btn:disabled:before,.btn:disabled:after{display:none}
+.btn.outline:disabled{background:transparent;color:#8d8279;border-color:#8d8279}
+.pwwrap{position:relative;--eyebg:#211f1d}
+body.light .pwwrap{--eyebg:#f4efe6}
+.pwwrap input{padding-right:50px}
+.eye{position:absolute;right:6px;top:50%;width:38px;height:38px;margin-top:-19px;border:0;border-radius:999px;background:transparent;color:var(--gold2);cursor:pointer;display:grid;place-items:center;padding:0;transition:background .25s,transform .25s}
+.eye:hover{background:#c9a66b26}
+.eye:active{transform:scale(.86)}
+.eye:focus-visible{outline:2px solid var(--gold2);outline-offset:2px}
+.eye svg{grid-area:1/1;width:22px;height:22px;transition:opacity .25s,transform .45s cubic-bezier(.3,1.4,.5,1)}
+.eye .e-off{opacity:0;transform:rotate(-50deg) scale(.4)}
+.eye.on .e-on{opacity:0;transform:rotate(50deg) scale(.4)}
+.eye.on .e-off{opacity:1;transform:none}
+#pwModal{z-index:70}
+#login{z-index:70}
+
+/* ===== V4: on-theme two-colour buttons (champagne gold -> copper) ===== */
+:root{--b1:#ecd49b;--b2:#c28a3f;--h1:#f7e5b3;--h2:#d79c4a}
+.btn{background:linear-gradient(105deg,var(--b1) 0%,var(--b2) 100%);border:1px solid #a8742f;color:#1a1208;box-shadow:inset 0 1px 0 #ffffff66,inset 0 -3px 6px #7a4d1555,0 8px 22px -8px #c28a3fa6}
+.btn:before{background:linear-gradient(180deg,#ffffff55,#ffffff08)}
+.btn:hover{background:linear-gradient(105deg,var(--h1) 0%,var(--h2) 100%);box-shadow:inset 0 1px 0 #ffffff80,inset 0 -3px 6px #7a4d1544,0 0 0 4px #c28a3f2e,0 14px 28px -8px #c28a3fcc}
+.btn:active{background:linear-gradient(105deg,var(--h2) 0%,var(--h1) 100%);box-shadow:inset 0 3px 8px #7a4d1566,0 2px 8px -2px #c28a3f88}
+.btn:focus-visible{box-shadow:0 0 0 3px var(--bg),0 0 0 5px var(--b2),inset 0 1px 0 #ffffff66}
+.btn.outline{background:transparent;border:1.5px solid var(--gold);color:var(--gold2);box-shadow:none}
+.btn.outline:hover{background:linear-gradient(105deg,var(--h1) 0%,var(--h2) 100%);color:#1a1208;border-color:#a8742f;box-shadow:inset 0 1px 0 #ffffff80,0 12px 26px -8px #c28a3fcc}
+.btn.outline:active{background:linear-gradient(105deg,var(--h2) 0%,var(--h1) 100%)}
+.btn:disabled{background:linear-gradient(105deg,#9a8e84,#7f726a);border-color:#6f635b;color:#e8dfd7;box-shadow:none}
+.btn.outline:disabled{background:transparent;color:#8d8279;border-color:#8d8279}
+.act:hover{background:linear-gradient(105deg,var(--b1),var(--b2));color:#1a1208;border-color:#a8742f}
+
+/* ===== V5: lamp pull-cord theme switch ===== */
+#cord{position:fixed;top:0;right:14px;width:26px;height:0;z-index:50;--len:92px;--pull:0px;transition:opacity .3s}
+#cord .sway{position:absolute;top:0;left:0;width:26px;transform-origin:50% 0;animation:sway 5s ease-in-out infinite}
+#cord.drag .sway{animation:none}
+@keyframes sway{0%,100%{transform:rotate(-1.6deg)}50%{transform:rotate(1.6deg)}}
+#cord .rope{position:absolute;top:-6px;left:11px;width:4px;height:calc(var(--len) + var(--pull) + 6px);border-radius:2px;background:repeating-linear-gradient(165deg,#d9c79f 0 2px,#8a7249 2px 4px);box-shadow:1px 0 2px #0005}
+#cord .pull{position:absolute;left:0;top:calc(var(--len) + var(--pull) - 4px);width:26px;height:40px;padding:0;border:0;cursor:grab;touch-action:none;-webkit-tap-highlight-color:transparent;border-radius:46% 46% 50% 50%/28% 28% 72% 72%;background:radial-gradient(circle at 34% 28%,#d49a62 0,#8a4f26 45%,#4b2711 100%);box-shadow:0 8px 12px -2px #0007,inset -3px -4px 6px #0006,inset 2px 2px 3px #ffffff35}
+#cord.drag .pull{cursor:grabbing}
+#cord .pull:focus-visible{outline:2px solid var(--gold2);outline-offset:4px}
+#cord .cap{position:absolute;top:-7px;left:8px;width:10px;height:10px;border-radius:2px 2px 4px 4px;background:linear-gradient(90deg,#8a6a2a,#f1d98a,#8a6a2a)}
+#cord:not(.drag) .rope{transition:height .6s cubic-bezier(.3,1.9,.5,1)}
+#cord:not(.drag) .pull{transition:top .6s cubic-bezier(.3,1.9,.5,1)}
+body:has(#admin) #cord,body:has(.modal.open) #cord,body:has(#links.open) #cord{opacity:0;pointer-events:none}
+#bloom{position:fixed;inset:0;z-index:45;pointer-events:none;opacity:0;animation:bloom .8s ease-out forwards}
+#bloom.on{background:radial-gradient(circle at calc(100% - 27px) 110px,#fff6cf 0,#fff1b8aa 18%,transparent 65%)}
+#bloom.off{background:radial-gradient(circle at calc(100% - 27px) 110px,#000 0,#000a 25%,transparent 70%)}
+@keyframes bloom{0%{opacity:0}20%{opacity:1}100%{opacity:0}}
+@media(prefers-reduced-motion:reduce){#cord .sway{animation:none}#bloom{display:none}}
+</style></head><body>
+<div id="prog"></div>
+<div id="cord"><div class="sway"><div class="rope"></div><button id="themeToggle" class="pull" type="button" role="switch" aria-checked="true" aria-label="Pull cord to switch theme" title="Pull to switch theme"><span class="cap"></span></button></div></div>
+<header class="nav" id="nav"><div class="wrap navin"><a class="brand" href="#home"><div class="mark"><span>Y</span></div><div class="brandname">YAWARI BLENDZ<small>THE ART OF THE BLEND</small></div></a><button class="hamb" id="hamb">☰</button><nav class="links" id="links"><a href="#home">Home</a><a href="#about">Our Story</a><a href="#services">Services</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a><a class="btn small" href="#booking">Book a Visit</a><button class="btn outline small" id="headerAdmin" type="button" aria-haspopup="dialog">&#128274; Owner Dashboard</button></nav></div></header>
+<main>
+<section class="hero" id="home"><div class="wrap"><div class="hero-content"><div class="eyebrow reveal">Precision · Craft · Confidence</div><h1 class="reveal">Own your look.<br><em>Define your style.</em></h1><p class="reveal">More than a haircut. It's a moment for yourself. Step into Yawari Blendz for sharp cuts, considered details and a finish that feels unmistakably you.</p><div class="actions reveal"><a class="btn" href="#booking">Book your appointment <span class="arr">↗</span></a><a class="btn outline" href="#services">Explore services</a></div><div class="note reveal">GOOD HAIR. GOOD ENERGY. EVERY TIME.</div></div></div><div class="cue">SCROLL TO DISCOVER ↓</div></section>
+<div class="strip"><div class="wrap stripgrid"><div class="stripitem"><div class="ico">✦</div><div><b>Detail-driven cuts</b><small>Every line has a purpose</small></div></div><div class="stripitem"><div class="ico">◇</div><div><b>Your time matters</b><small>Book a slot that works for you</small></div></div><div class="stripitem"><div class="ico">✧</div><div><b>Personal style</b><small>A look made to fit you</small></div></div></div></div>
+<section class="pad" id="about"><div class="wrap aboutgrid"><div class="aboutphoto reveal"></div><div class="about reveal"><div class="eyebrow">The Yawari experience</div><h2>Classic craft.<br><span class="gold">Modern edge.</span></h2><p>At Yawari Blendz, we believe a great haircut is built on more than technique. It's about listening, taking care with the details and making sure you leave feeling your best.</p><p>From timeless cuts to fresh fades and clean beard work, our focus is simple: quality service, a welcoming chair and a style that feels like yours.</p><div class="signature">Your style, our craft.</div></div></div></section>
+<section class="pad dark" id="services"><div class="wrap"><div class="head reveal"><div class="eyebrow">Made for your style</div><h2>Services with <span class="gold">purpose.</span></h2><p>Choose your service and let us take care of the details. These are sample demo prices and can be changed to the salon's actual rates.</p></div><div class="cards">
+<article class="service reveal"><div class="num">01</div><h3>Signature Haircut</h3><p>A tailored cut finished with clean lines and a considered style.</p><div class="servicefoot"><span class="price">Rs. 800</span><span class="duration">30–40 min</span></div></article>
+<article class="service reveal"><div class="num">02</div><h3>Skin Fade</h3><p>A seamless fade with sharp detailing and a fresh finish.</p><div class="servicefoot"><span class="price">Rs. 1,000</span><span class="duration">40–50 min</span></div></article>
+<article class="service reveal"><div class="num">03</div><h3>Beard Sculpt</h3><p>Shape, line and refine your beard for a clean profile.</p><div class="servicefoot"><span class="price">Rs. 500</span><span class="duration">20–25 min</span></div></article>
+<article class="service reveal"><div class="num">04</div><h3>Hair & Beard</h3><p>A complete refresh: a fresh cut paired with beard detailing.</p><div class="servicefoot"><span class="price">Rs. 1,200</span><span class="duration">50–60 min</span></div></article>
+<article class="service reveal"><div class="num">05</div><h3>Hair Styling</h3><p>Finishing and styling for a polished look or special occasion.</p><div class="servicefoot"><span class="price">Rs. 600</span><span class="duration">20–30 min</span></div></article>
+<article class="service reveal"><div class="num">06</div><h3>Facial Clean-up</h3><p>A refreshing grooming add-on to complete your visit.</p><div class="servicefoot"><span class="price">Rs. 1,500</span><span class="duration">35–45 min</span></div></article>
+</div></div></section>
+<section class="pad" id="gallery"><div class="wrap"><div class="head reveal"><div class="eyebrow">A closer look</div><h2>Craft in every <span class="gold">detail.</span></h2><p>A glimpse of the atmosphere, the craft and the looks that inspire us.</p></div><div class="gallery"><div class="reveal"><img loading="lazy" src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?auto=format&fit=crop&w=900&q=85" alt="Barber giving a haircut"></div><div class="reveal"><img loading="lazy" src="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?auto=format&fit=crop&w=700&q=85" alt="Barber tools"></div><div class="reveal"><img loading="lazy" src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=700&q=85" alt="Barbershop interior"></div><div class="reveal"><img loading="lazy" src="https://images.unsplash.com/photo-1517832606299-7ae9b720a186?auto=format&fit=crop&w=700&q=85" alt="Hair styling"></div><div class="reveal"><img loading="lazy" src="https://images.unsplash.com/photo-1593702295094-aea8c4f6f1c5?auto=format&fit=crop&w=700&q=85" alt="Men's grooming"></div></div></div></section>
+<section class="pad dark"><div class="wrap"><div class="head reveal"><div class="eyebrow">The hands behind the craft</div><h2>Meet your <span class="gold">barbers.</span></h2><p>Skilled hands, a good eye and a passion for getting the details right.</p></div><div class="team"><div class="person reveal"><div class="avatar">Y</div><h3 class="serif">Senior Barber</h3><p>Precision cuts & fades</p></div><div class="person reveal"><div class="avatar">B</div><h3 class="serif">Style Specialist</h3><p>Modern styles & finishing</p></div><div class="person reveal"><div class="avatar">G</div><h3 class="serif">Grooming Expert</h3><p>Beard shaping & detail</p></div></div></div></section>
+<section class="pad booking" id="booking"><div class="wrap bookgrid"><div class="bookinfo reveal"><div class="eyebrow">Your chair is waiting</div><h2>Make time for <span class="gold">yourself.</span></h2><p>Choose your service and preferred time. Send a booking request and our team will confirm your appointment.</p><div class="points"><span>Choose the service you want</span><span>Pick a date and preferred time</span><span>Wait for confirmation from the salon</span></div></div><form class="form reveal" id="bookingForm"><h3>Request an appointment</h3><div class="formgrid">
+<div class="field"><label for="name">YOUR NAME *</label><input id="name" name="name" placeholder="Full name" required maxlength="70"></div><div class="field"><label for="phone">PHONE NUMBER *</label><input id="phone" name="phone" type="tel" placeholder="03XX XXXXXXX" required maxlength="20"></div>
+<div class="field"><label for="service">SELECT SERVICE *</label><select id="service" name="service" required><option value="">Choose a service</option><option>Signature Haircut — Rs. 800</option><option>Skin Fade — Rs. 1,000</option><option>Beard Sculpt — Rs. 500</option><option>Hair & Beard — Rs. 1,200</option><option>Hair Styling — Rs. 600</option><option>Facial Clean-up — Rs. 1,500</option></select></div><div class="field"><label for="barber">PREFERRED BARBER</label><select id="barber" name="barber"><option>Any available barber</option><option>Senior Barber</option><option>Style Specialist</option><option>Grooming Expert</option></select></div>
+<div class="field"><label for="date">PREFERRED DATE *</label><input id="date" name="date" type="date" required></div><div class="field"><label for="time">PREFERRED TIME *</label><select id="time" name="time" required><option value="">Select a time</option><option>10:00 AM</option><option>11:00 AM</option><option>12:00 PM</option><option>01:00 PM</option><option>02:00 PM</option><option>03:00 PM</option><option>04:00 PM</option><option>05:00 PM</option><option>06:00 PM</option><option>07:00 PM</option><option>08:00 PM</option></select></div>
+<div class="field full"><label for="notes">ANYTHING WE SHOULD KNOW? (OPTIONAL)</label><textarea id="notes" name="notes" rows="3" placeholder="Tell us about your preferred style..."></textarea></div><div class="field full"><button class="btn" type="submit">Send booking request <span class="arr">↗</span></button></div></div><div class="hint">Your request stays pending until the salon confirms it. This is a local demonstration.</div><div class="msg" id="msg" role="status"></div></form></div></section>
+<section class="pad dark"><div class="wrap"><div class="head reveal"><div class="eyebrow">The good word</div><h2>Good cuts. <span class="gold">Good people.</span></h2><p>Great service is remembered. Here is the kind of experience we aim to create.</p></div><div class="reviews"><article class="review reveal"><div class="stars">★★★★★</div><p>“A fresh cut can change the whole feel of your day. The details and finish make all the difference.”</p><b>— The Yawari standard</b></article><article class="review reveal"><div class="stars">★★★★★</div><p>“A welcoming chair, a clear consultation and a style that feels right for you.”</p><b>— The Yawari experience</b></article><article class="review reveal"><div class="stars">★★★★★</div><p>“Good grooming is personal. Enjoy the process and leave feeling refreshed.”</p><b>— The Yawari approach</b></article></div></div></section>
+<section class="pad" id="contact"><div class="wrap contactgrid"><div class="reveal"><div class="eyebrow">Come say hello</div><h2 class="serif" style="font-size:clamp(2.5rem,5vw,4rem);line-height:1.05;margin:12px 0">Let's get you<br><span class="gold">looking sharp.</span></h2><p style="color:var(--muted)">Have a question or want to talk through your next look? Get in touch with the team.</p><div class="details"><div class="detail"><div class="detailicon">⌖</div><div><b>Visit the salon</b><small>Salon address to be added</small></div></div><div class="detail"><div class="detailicon">☎</div><div><b>Call us</b><small>Salon phone number to be added</small></div></div><div class="detail"><div class="detailicon">◷</div><div><b>Opening hours</b><small>Daily hours to be confirmed</small></div></div></div></div><div class="map reveal"><div><strong>Yawari Blendz</strong>Salon location will appear here<br><small>Address and map can be added before launch.</small></div></div></div></section>
+</main><footer><div class="wrap"><div class="footop"><a class="brand" href="#home"><div class="mark"><span>Y</span></div><div class="brandname">YAWARI BLENDZ<small>THE ART OF THE BLEND</small></div></a><p>Precision in every cut. Confidence in every look.</p></div><div class="footbottom"><span>© <span id="year"></span> Yawari Blendz. All rights reserved.</span><span id="secretTap">Crafted with care.</span></div></div></footer>
+
+<div class="modal" id="success"><div class="modalbox"><div class="eyebrow">Request received</div><h2 class="serif">Thank you.</h2><p style="color:var(--muted)">Your appointment request has been saved in this browser demo. The salon still needs to confirm it.</p><button class="btn" id="done">Done</button></div></div>
+<template id="adminTpl"><div class="admin" id="admin"><div class="adminbar"><div class="wrap adminbarin"><div class="brand"><div class="mark"><span>Y</span></div><div class="brandname">YAWARI BLENDZ<small>OWNER DASHBOARD · DEMO</small></div></div><div class="adminacts"><button class="btn outline small" id="pwOpen" type="button">&#128273; Change password</button><button class="btn small" id="back" type="button">&larr; Website</button></div></div></div><div class="wrap admincontent"><div class="eyebrow">Management overview</div><h1 class="serif" style="font-size:2.8rem;margin:5px 0">Appointments</h1><p style="color:var(--muted)">Review customer requests and manage their booking status.</p><div class="stats"><div class="stat"><small>Total requests</small><strong id="total">0</strong></div><div class="stat"><small>Pending</small><strong id="pending">0</strong></div><div class="stat"><small>Confirmed</small><strong id="confirmed">0</strong></div><div class="stat"><small>Completed</small><strong id="completed">0</strong></div></div><div style="display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap;margin:32px 0 14px"><h2 class="serif">Booking requests</h2><button class="btn outline small" id="export">Export CSV ↓</button></div><div class="tablewrap"><table><thead><tr><th>Customer</th><th>Phone</th><th>Service</th><th>Date & time</th><th>Barber</th><th>Status</th><th>Actions</th></tr></thead><tbody id="rows"></tbody></table><div class="empty" id="empty">No appointment requests yet. New bookings will appear here.</div></div><p style="color:var(--muted);font-size:.77rem;margin-top:15px">Demo limitation: bookings and the owner password live in this browser only (not server-secure). For real live bookings from customer phones, connect a secure online database/backend and deploy the website.</p></div></div></template>
+<div class="modal" id="login"><form class="modalbox" id="loginForm" autocomplete="off"><div class="eyebrow">Owner access</div><h2 class="serif" style="margin:6px 0 4px">Enter password</h2><p style="color:var(--muted);font-size:.85rem;margin:0">This area is for the salon owner only.</p><div class="field"><div class="pwwrap"><input id="pin" type="password" placeholder="Password" required autocomplete="current-password"><button type="button" class="eye" aria-label="Show password" aria-pressed="false"><svg class="e-on" viewBox="0 0 24 24"><path d="M12 5C6.5 5 2.7 9.2 1.5 12c1.2 2.8 5 7 10.5 7s9.3-4.2 10.5-7C21.3 9.2 17.5 5 12 5z" fill="currentColor"/><circle cx="12" cy="12" r="4.6" fill="var(--eyebg)"/><circle cx="12" cy="12" r="2.4" fill="currentColor"/></svg><svg class="e-off" viewBox="0 0 24 24"><path d="M12 5C6.5 5 2.7 9.2 1.5 12c1.2 2.8 5 7 10.5 7s9.3-4.2 10.5-7C21.3 9.2 17.5 5 12 5z" fill="currentColor"/><circle cx="12" cy="12" r="4.6" fill="var(--eyebg)"/><circle cx="12" cy="12" r="2.4" fill="currentColor"/><path d="M4 20L20 4" stroke="var(--eyebg)" stroke-width="5" stroke-linecap="round"/><path d="M4 20L20 4" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></button></div></div><div class="msg" id="loginMsg" role="alert"></div><div class="mrow"><button class="btn" id="loginGo" type="submit">Unlock</button><button class="btn outline" type="button" id="loginCancel">Cancel</button></div></form></div>
+<div class="modal" id="pwModal"><form class="modalbox" id="pwForm" autocomplete="off"><div class="eyebrow">Security</div><h2 class="serif" style="margin:6px 0 0">Change password</h2><div class="field"><label for="pwOld">CURRENT PASSWORD</label><div class="pwwrap"><input id="pwOld" type="password" required><button type="button" class="eye" aria-label="Show password" aria-pressed="false"><svg class="e-on" viewBox="0 0 24 24"><path d="M12 5C6.5 5 2.7 9.2 1.5 12c1.2 2.8 5 7 10.5 7s9.3-4.2 10.5-7C21.3 9.2 17.5 5 12 5z" fill="currentColor"/><circle cx="12" cy="12" r="4.6" fill="var(--eyebg)"/><circle cx="12" cy="12" r="2.4" fill="currentColor"/></svg><svg class="e-off" viewBox="0 0 24 24"><path d="M12 5C6.5 5 2.7 9.2 1.5 12c1.2 2.8 5 7 10.5 7s9.3-4.2 10.5-7C21.3 9.2 17.5 5 12 5z" fill="currentColor"/><circle cx="12" cy="12" r="4.6" fill="var(--eyebg)"/><circle cx="12" cy="12" r="2.4" fill="currentColor"/><path d="M4 20L20 4" stroke="var(--eyebg)" stroke-width="5" stroke-linecap="round"/><path d="M4 20L20 4" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></button></div></div><div class="field"><label for="pwNew">NEW PASSWORD (6+ CHARACTERS)</label><div class="pwwrap"><input id="pwNew" type="password" required minlength="6"><button type="button" class="eye" aria-label="Show password" aria-pressed="false"><svg class="e-on" viewBox="0 0 24 24"><path d="M12 5C6.5 5 2.7 9.2 1.5 12c1.2 2.8 5 7 10.5 7s9.3-4.2 10.5-7C21.3 9.2 17.5 5 12 5z" fill="currentColor"/><circle cx="12" cy="12" r="4.6" fill="var(--eyebg)"/><circle cx="12" cy="12" r="2.4" fill="currentColor"/></svg><svg class="e-off" viewBox="0 0 24 24"><path d="M12 5C6.5 5 2.7 9.2 1.5 12c1.2 2.8 5 7 10.5 7s9.3-4.2 10.5-7C21.3 9.2 17.5 5 12 5z" fill="currentColor"/><circle cx="12" cy="12" r="4.6" fill="var(--eyebg)"/><circle cx="12" cy="12" r="2.4" fill="currentColor"/><path d="M4 20L20 4" stroke="var(--eyebg)" stroke-width="5" stroke-linecap="round"/><path d="M4 20L20 4" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></button></div></div><div class="field"><label for="pwNew2">CONFIRM NEW PASSWORD</label><div class="pwwrap"><input id="pwNew2" type="password" required><button type="button" class="eye" aria-label="Show password" aria-pressed="false"><svg class="e-on" viewBox="0 0 24 24"><path d="M12 5C6.5 5 2.7 9.2 1.5 12c1.2 2.8 5 7 10.5 7s9.3-4.2 10.5-7C21.3 9.2 17.5 5 12 5z" fill="currentColor"/><circle cx="12" cy="12" r="4.6" fill="var(--eyebg)"/><circle cx="12" cy="12" r="2.4" fill="currentColor"/></svg><svg class="e-off" viewBox="0 0 24 24"><path d="M12 5C6.5 5 2.7 9.2 1.5 12c1.2 2.8 5 7 10.5 7s9.3-4.2 10.5-7C21.3 9.2 17.5 5 12 5z" fill="currentColor"/><circle cx="12" cy="12" r="4.6" fill="var(--eyebg)"/><circle cx="12" cy="12" r="2.4" fill="currentColor"/><path d="M4 20L20 4" stroke="var(--eyebg)" stroke-width="5" stroke-linecap="round"/><path d="M4 20L20 4" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></button></div></div><div class="msg" id="pwMsg" role="status"></div><div class="mrow"><button class="btn" type="submit">Save password</button><button class="btn outline" type="button" id="pwCancel">Cancel</button></div></form></div>
+
+<script>
+const $=s=>document.querySelector(s),key="yawariBlendzBookingsV1",pkey="yawariBlendzOwnerV1";
+let bookings=[];try{bookings=JSON.parse(localStorage.getItem(key)||"[]")}catch(e){}
+const save=()=>{try{localStorage.setItem(key,JSON.stringify(bookings))}catch(e){}};
+const reduce=matchMedia("(prefers-reduced-motion:reduce)").matches;
+let authed=sessionStorage.getItem("yb_owner")==="1",idleT=null;
+$("#year").textContent=new Date().getFullYear();
+const d=$("#date"),now=new Date();d.min=new Date(now.getTime()-now.getTimezoneOffset()*60000).toISOString().slice(0,10);
+
+/* ---------- Theme switch ---------- */
+const themeButton=$("#themeToggle"),root=document.documentElement;
+function setTheme(mode,anim){
+  if(anim){root.classList.add("tchange");setTimeout(()=>root.classList.remove("tchange"),700)}
+  document.body.classList.toggle("light",mode==="light");
+  try{localStorage.setItem("yawariBlendzTheme",mode)}catch(e){}
+  themeButton.setAttribute("aria-checked",String(mode!=="light"));
+  themeButton.setAttribute("aria-label",mode==="light"?"Pull cord to switch to dark mode":"Pull cord to switch to light mode");
+  document.querySelector('meta[name=theme-color]').content=mode==="light"?"#f5f1e9":"#11100f";
+}
+let saved="dark";try{saved=localStorage.getItem("yawariBlendzTheme")||"dark"}catch(e){}
+setTheme(saved,false);
+const cord=$("#cord"),MAXP=70,TRIG=30;let drag=null,touched=false;
+const setPull=v=>cord.style.setProperty("--pull",v+"px");
+function bloom(toLight){if(reduce)return;const b=document.createElement("div");b.id="bloom";b.className=toLight?"on":"off";document.body.appendChild(b);b.addEventListener("animationend",()=>b.remove())}
+function flip(){const toLight=!document.body.classList.contains("light");setTheme(toLight?"light":"dark",true);bloom(toLight)}
+function tug(){setPull(36);setTimeout(()=>setPull(0),140);flip()}
+themeButton.addEventListener("pointerdown",e=>{drag={y:e.clientY,p:0};touched=true;try{themeButton.setPointerCapture(e.pointerId)}catch(x){}cord.classList.add("drag")});
+themeButton.addEventListener("pointermove",e=>{if(!drag)return;const dy=Math.max(0,e.clientY-drag.y);drag.p=Math.min(dy<=MAXP?dy:MAXP+(dy-MAXP)*.2,95);setPull(drag.p)});
+function endDrag(e,cancel){if(!drag)return;const moved=Math.abs(e.clientY-drag.y),p=drag.p;drag=null;cord.classList.remove("drag");
+  if(cancel){setPull(0);return}
+  if(p>=TRIG){setPull(0);flip()}else if(moved<6){tug()}else setPull(0)}
+themeButton.addEventListener("pointerup",e=>endDrag(e,false));
+themeButton.addEventListener("pointercancel",e=>endDrag(e,true));
+themeButton.addEventListener("click",e=>{if(e.detail===0)tug()});
+setTimeout(()=>{if(!touched&&!reduce){setPull(24);setTimeout(()=>setPull(0),260)}},1800);
+
+/* ---------- Scroll: progress, nav hide/show, hero parallax ---------- */
+const nav=$("#nav"),prog=$("#prog"),hero=$(".hero"),hc=$(".hero-content");let lastY=0,tick=false;
+function onScroll(){
+  const y=scrollY,max=document.documentElement.scrollHeight-innerHeight;
+  nav.classList.toggle("scrolled",y>20);
+  prog.style.transform="scaleX("+(max>0?Math.min(1,y/max):0)+")";
+  if(y>140&&y>lastY+5&&!$("#links").classList.contains("open"))nav.classList.add("hide");
+  else if(y<lastY-5||y<140)nav.classList.remove("hide");
+  lastY=y;
+  if(!reduce&&y<innerHeight*1.2){
+    hero.style.backgroundPositionY="calc(50% + "+(y*.25)+"px)";
+    hc.style.transform="translateY("+(y*.14)+"px)";
+    hc.style.opacity=Math.max(0,1-y/(innerHeight*.8));
+  }
+  tick=false;
+}
+addEventListener("scroll",()=>{if(!tick){tick=true;requestAnimationFrame(onScroll)}},{passive:true});onScroll();
+
+/* ---------- Reveal with stagger + direction ---------- */
+document.querySelectorAll(".cards,.team,.reviews,.gallery,.points,.stripgrid,.details").forEach(g=>[...g.children].forEach((c,i)=>{c.classList.add("reveal");c.style.setProperty("--dl",(i*.09)+"s")}));
+document.querySelectorAll(".hero-content>*").forEach((c,i)=>c.style.setProperty("--dl",(i*.12)+"s"));
+const dirs={".aboutphoto":"left",".about":"right",".bookinfo":"left","#bookingForm":"right",".map":"right",".contactgrid>.reveal:first-child":"left",".gallery>div:first-child":"zoom"};
+Object.entries(dirs).forEach(([s,v])=>{const el=document.querySelector(s);if(el)el.dataset.r=v});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const t=e.target;t.classList.add("visible");setTimeout(()=>t.classList.add("done"),1500);io.unobserve(t)}}),{threshold:.12,rootMargin:"0px 0px -4% 0px"});
+document.querySelectorAll(".reveal").forEach(el=>io.observe(el));
+
+/* ---------- Mobile menu ---------- */
+$("#hamb").onclick=()=>$("#links").classList.toggle("open");
+$("#links").querySelectorAll("a").forEach(a=>a.onclick=()=>$("#links").classList.remove("open"));
+
+/* ---------- Booking form (public) ---------- */
+$("#bookingForm").addEventListener("submit",e=>{e.preventDefault();const f=new FormData(e.currentTarget),b={id:String(Date.now()),name:f.get("name").trim(),phone:f.get("phone").trim(),service:f.get("service"),barber:f.get("barber"),date:f.get("date"),time:f.get("time"),notes:f.get("notes").trim(),status:"Pending"};if(!b.name||!b.phone||!b.service||!b.date||!b.time)return;const clash=bookings.some(x=>x.date===b.date&&x.time===b.time&&x.status==="Confirmed"&&(x.barber===b.barber||x.barber==="Any available barber"||b.barber==="Any available barber"));if(clash){$("#msg").textContent="That time has a confirmed booking. Please choose another time.";$("#msg").classList.add("show");return}$("#msg").classList.remove("show");bookings.unshift(b);save();e.currentTarget.reset();render();$("#success").classList.add("open")});
+$("#done").onclick=()=>$("#success").classList.remove("open");
+
+/* ---------- Owner auth ---------- */
+const SALT="yawari-blendz::",DEF={sha:"d580ff080c99320e60af2104278327afea0d17b5ca56cd4dae6669e9e3b43029",fnv:"feef31c9"};
+const fnv=s=>{let h=0x811c9dc5;for(const b of new TextEncoder().encode(SALT+s)){h^=b;h=Math.imul(h,0x01000193)>>>0}return h.toString(16)};
+async function sha(s){if(window.crypto&&crypto.subtle){const b=await crypto.subtle.digest("SHA-256",new TextEncoder().encode(SALT+s));return[...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,"0")).join("")}return null}
+const digest=async s=>({sha:await sha(s),fnv:fnv(s)});
+function stored(){try{return JSON.parse(localStorage.getItem(pkey))||DEF}catch(e){return DEF}}
+async function check(p){const x=await digest(p),t=stored();return x.sha&&t.sha?x.sha===t.sha:x.fnv===t.fnv}
+function tries(){try{return JSON.parse(localStorage.getItem("yb_try"))||{n:0,until:0}}catch(e){return{n:0,until:0}}}
+function note(el,txt,err){el.textContent=txt;el.classList.add("show");el.classList.toggle("err",!!err)}
+function shake(box){box.classList.remove("shake");void box.offsetWidth;box.classList.add("shake")}
+
+function requestOwner(){
+  if(authed){unlock();return}
+  $("#loginMsg").classList.remove("show");$("#login").classList.add("open");setTimeout(()=>$("#pin").focus(),60);
+  const st=tries();if(st.until>Date.now())lockUI(st.until);
+}
+function closeLogin(){$("#login").classList.remove("open");$("#pin").value="";resetEyes()}
+$("#loginCancel").onclick=closeLogin;
+let lockTimer=null;
+function lockUI(until){const btn=$("#loginGo");clearInterval(lockTimer);const upd=()=>{const r=Math.ceil((until-Date.now())/1000);if(r<=0){clearInterval(lockTimer);btn.disabled=false;btn.textContent="Unlock";$("#loginMsg").classList.remove("show");return}btn.disabled=true;btn.textContent="Locked "+r+"s"};upd();lockTimer=setInterval(upd,500)}
+$("#loginForm").addEventListener("submit",async e=>{
+  e.preventDefault();const form=e.currentTarget,m=$("#loginMsg"),btn=$("#loginGo"),st=tries(),t=Date.now();
+  if(st.until>t){note(m,"Too many attempts. Please wait.",1);shake(form);lockUI(st.until);return}
+  btn.disabled=true;const ok=await check($("#pin").value);btn.disabled=false;
+  if(ok){localStorage.removeItem("yb_try");clearInterval(lockTimer);authed=true;sessionStorage.setItem("yb_owner","1");closeLogin();unlock()}
+  else{st.n++;if(st.n%5===0)st.until=t+60000*Math.pow(2,st.n/5-1);try{localStorage.setItem("yb_try",JSON.stringify(st))}catch(x){}
+    if(st.until>t){note(m,"Wrong password. Too many attempts.",1);lockUI(st.until)}else note(m,"Wrong password. "+(5-st.n%5)+" attempt(s) left.",1);
+    shake(form);$("#pin").select()}
+});
+/* show / hide password eye */
+function resetEyes(){document.querySelectorAll(".eye").forEach(b=>{b.classList.remove("on");b.setAttribute("aria-pressed","false");b.setAttribute("aria-label","Show password");const i=b.parentElement.querySelector("input");if(i)i.type="password"})}
+document.querySelectorAll(".eye").forEach(b=>b.addEventListener("click",()=>{const i=b.parentElement.querySelector("input"),show=i.type==="password";i.type=show?"text":"password";b.classList.toggle("on",show);b.setAttribute("aria-pressed",String(show));b.setAttribute("aria-label",show?"Hide password":"Show password");i.focus()}));
+
+function unlock(){
+  if(!authed)return;
+  if(!$("#admin")){document.body.appendChild($("#adminTpl").content.cloneNode(true));bindAdmin()}
+  $("#admin").classList.add("open");document.body.style.overflow="hidden";render();resetIdle();
+}
+function closeAdmin(){const a=$("#admin");if(a)a.remove();document.body.style.overflow=""}
+function lock(){authed=false;sessionStorage.removeItem("yb_owner");closeAdmin();clearTimeout(idleT)}
+function resetIdle(){clearTimeout(idleT);idleT=setTimeout(lock,10*60*1000)}
+["pointerdown","keydown","scroll"].forEach(ev=>addEventListener(ev,()=>{if(authed&&$("#admin"))resetIdle()},{passive:true,capture:true}));
+
+function bindAdmin(){
+  $("#back").onclick=lock;
+  $("#pwOpen").onclick=()=>{$("#pwForm").reset();resetEyes();$("#pwMsg").classList.remove("show");$("#pwModal").classList.add("open");setTimeout(()=>$("#pwOld").focus(),60)};
+  $("#export").onclick=()=>{if(!bookings.length){alert("No bookings to export yet.");return}let cols=["name","phone","service","barber","date","time","status","notes"],csv=[cols.join(","),...bookings.map(b=>cols.map(k=>'"'+String(b[k]||"").replace(/"/g,'""')+'"').join(","))].join("\n"),url=URL.createObjectURL(new Blob([csv],{type:"text/csv"})),a=document.createElement("a");a.href=url;a.download="yawari-blendz-appointments.csv";a.click();URL.revokeObjectURL(url)};
+  $("#rows").addEventListener("click",ev=>{const btn=ev.target.closest("[data-status]");if(!btn)return;const b=bookings.find(x=>x.id===btn.dataset.id);if(!b)return;
+    if(btn.dataset.status==="Deleted"){if(!confirm("Delete this booking?"))return;bookings=bookings.filter(x=>x.id!==b.id)}else b.status=btn.dataset.status;save();render()});
+}
+
+/* change passcode */
+$("#pwCancel").onclick=()=>$("#pwModal").classList.remove("open");
+$("#pwForm").addEventListener("submit",async e=>{
+  e.preventDefault();const m=$("#pwMsg"),o=$("#pwOld").value,n=$("#pwNew").value,c=$("#pwNew2").value;
+  if(!authed)return;
+  if(!(await check(o))){note(m,"Current password is wrong.",1);shake(e.currentTarget);return}
+  if(n.length<6){note(m,"Use at least 6 characters.",1);return}
+  if(n===o){note(m,"New password must be different.",1);return}
+  if(n!==c){note(m,"New passwords do not match.",1);return}
+  try{localStorage.setItem(pkey,JSON.stringify(await digest(n)))}catch(x){}
+  note(m,"Password updated on this device.",0);setTimeout(()=>$("#pwModal").classList.remove("open"),900);
+});
+
+$("#headerAdmin").addEventListener("click",requestOwner);
+/* hidden entry points: #owner link, triple-tap footer, Ctrl+Shift+O */
+let taps=[];$("#secretTap").addEventListener("click",()=>{const n=Date.now();taps=taps.filter(t=>n-t<1200);taps.push(n);if(taps.length>=3){taps=[];requestOwner()}});
+function hashCheck(){if(location.hash==="#owner"){try{history.replaceState(null,"",location.pathname+location.search)}catch(e){location.hash=""}requestOwner()}}
+addEventListener("hashchange",hashCheck);hashCheck();
+addEventListener("keydown",e=>{
+  if(e.ctrlKey&&e.shiftKey&&e.key.toLowerCase()==="o"){e.preventDefault();requestOwner()}
+  if(e.key==="Escape"){closeLogin();$("#pwModal").classList.remove("open");$("#success").classList.remove("open")}
+});
+
+/* ---------- Dashboard render ---------- */
+function esc(v){return String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+function count(el,n){const s=+el.textContent||0;if(s===n||reduce){el.textContent=n;return}let t0;const f=t=>{t0=t0||t;const p=Math.min(1,(t-t0)/500);el.textContent=Math.round(s+(n-s)*p);if(p<1)requestAnimationFrame(f)};requestAnimationFrame(f)}
+function render(){
+  if(!authed||!$("#admin"))return;
+  count($("#total"),bookings.length);["Pending","Confirmed","Completed"].forEach(s=>count($("#"+s.toLowerCase()),bookings.filter(b=>b.status===s).length));
+  $("#rows").innerHTML="";$("#empty").style.display=bookings.length?"none":"block";
+  bookings.forEach((b,i)=>{let tr=document.createElement("tr");tr.style.animationDelay=Math.min(i,12)*45+"ms";
+    tr.innerHTML=`<td><b>${esc(b.name)}</b><br><small>${esc(b.notes)}</small></td><td>${esc(b.phone)}</td><td>${esc(b.service)}</td><td>${esc(b.date)}<br>${esc(b.time)}</td><td>${esc(b.barber)}</td><td><span class="status ${esc(b.status)}">${esc(b.status)}</span></td><td>${b.status==="Pending"?`<button class="act" data-id="${esc(b.id)}" data-status="Confirmed">Approve</button><button class="act" data-id="${esc(b.id)}" data-status="Rejected">Reject</button>`:""}${b.status==="Confirmed"?`<button class="act" data-id="${esc(b.id)}" data-status="Completed">Complete</button>`:""}<button class="act" data-id="${esc(b.id)}" data-status="Deleted">Delete</button></td>`;
+    $("#rows").appendChild(tr)});
+}
+</script>
+</body></html>
